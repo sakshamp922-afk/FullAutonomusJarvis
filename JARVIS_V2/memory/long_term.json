@@ -1,0 +1,27 @@
+{
+  "identity": {},
+  "preferences": {
+    "language": {
+      "value": "Punjabi",
+      "updated": "2026-11-24"
+    }
+  },
+  "projects": {
+    "holographic_display_rc_car": {
+      "value": "Wants to create a holographic display on an RC car",
+      "updated": "2026-11-13"
+    }
+  },
+  "relationships": {
+    "jyotish": {
+      "value": "brother or close associate of the user",
+      "updated": "2026-11-24"
+    },
+    "yash_arora": {
+      "value": "messaged via WhatsApp",
+      "updated": "2026-11-24"
+    }
+  },
+  "wishes": {},
+  "notes": {}
+}
